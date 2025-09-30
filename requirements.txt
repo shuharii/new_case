@@ -1,0 +1,2 @@
+apache-airflow[gcp,postgres,crypto]==2.9.2
+tenacity==8.2.3
